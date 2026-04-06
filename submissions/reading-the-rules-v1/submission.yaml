@@ -1,0 +1,29 @@
+name: "Reading the Rules"
+
+authors:
+  - name: "Barada Sahu"
+    url: "https://github.com/mercurialsolo"
+
+description: >
+  Hybrid neuro-symbolic system that reads obfuscated game source code via AST analysis
+  to understand game mechanics, then dispatches specialized BFS solvers per game type.
+  A locally-bundled Gemma 4 E2B (2B) model provides iterative source-code reasoning
+  when programmatic methods fail. Key insight: understanding environments through
+  their causal structure (source code) is fundamentally more powerful than perception alone.
+  Total compute cost: ~$65.
+
+code_url: "https://github.com/mercurialsolo/arc-agi3-public"
+
+paper_url: ""
+
+versions:
+  - version: "1.0"
+    date: 2026-04-06
+    changes: "Initial submission — #1 on Kaggle leaderboard (0.66)"
+    models:
+      - name: "Gemma 4 E2B-it (2B parameters, locally bundled)"
+    scores:
+      - benchmark: "arc-agi-3"
+        scorecard_url: "https://three.arcprize.org/scorecards/738ca41b-1260-4032-9e7f-88857089b709"
+        set: "public"
+        cost: 0.00
